@@ -1,4 +1,4 @@
-# Trainingskarte: Bauch, Beine, Po
+# Trainingskarte für das Fitnessstudio
 
 Web-App zum Trainingsplan (Woche A/B, Tag A/B) mit Übungsskizzen, Abhaken, eigenen Übungen und Gewichtsverlauf. Funktioniert nach dem ersten Öffnen auch offline.
 
